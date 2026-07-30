@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: inventory_service
+
+  datasource:
+    driver: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3316/inventory_service
+    username: root
+    password: mysql
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+server:
+  port: 8087
